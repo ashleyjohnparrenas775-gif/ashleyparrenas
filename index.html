@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashley Parrenas Portfolio</title>
+   
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    
+    <nav>
+        <div class="nav-left">
+            <img src="profile.jpg" alt="Ashley Parrenas">
+            <h1>Ashley Parrenas</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="mode-toggle">Toggle Mode</button>
+    </nav>
+
+    
+    <section id="home" class="hero">
+        <h2>Hello, I'm Ashley!</h2>
+        <p>Welcome to my portfolio! Explore my work, skills, and projects. Feel free to reach out for collaboration or inquiries.</p>
+    </section>
+
+  
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I’m a CS student and creative technologist. I enjoy combining technology with design to build meaningful and functional projects. Passionate about learning, innovating, and sharing knowledge.</p>
+    </section>
+
+  
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-list">
+            <div class="project" data-type="image" data-src="embedded.jpg" data-desc="Embedded systems project: 4WD robot assembly and programming.">
+                <img src="embedded.jpg" alt="Embedded">
+                <p>Embedded Systems</p>
+            </div>
+            <div class="project" data-type="image" data-src="multi.jpg" data-desc="Multimedia project showing photography and creative expression.">
+                <img src="multi.jpg" alt="Multimedia Project">
+                <p>Multimedia</p>
+            </div>
+            <div class="project" data-type="image" data-src="contempo.jpg" data-desc="this was our project in contemporary world">
+                <img src="contempo.jpg" alt="Web Project">
+                <p>Contemporary World</p>
+            </div>
+            <div class="project" data-type="video" data-src="vid.mp4" data-desc="Entrepreneurial project: video pitch for business ideas.">
+                <img src="logo.jpg" alt="Video Pitch">
+                <p>Video Pitch</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Reach me at <a href="mailto:ashleyparrenas@gmail.com">ashleyparrenas@gmail.com</a></p>
+        <div class="social-links">
+            <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+
+    <div id="project-modal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-content">
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
